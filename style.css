@@ -1,0 +1,16 @@
+@charset "UTF-8";
+
+body {
+    background-color:#400E20;
+    color:#BF2C47;
+text-align: center;    
+}
+h1{
+    font-size: 35px;
+}
+
+button {
+    width: 60px;
+    background-color: #260B1A;
+    color:#F2F2F2
+}

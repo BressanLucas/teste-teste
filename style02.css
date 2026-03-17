@@ -1,0 +1,15 @@
+@charset "UTF-8";
+
+body{
+    background-color: #400E20;
+    color: #73142D;
+    text-align: center;
+}
+img {
+    width: 100px;
+    height: 100px;
+}
+a {
+    background-color: #73142D;
+    color: #b17d90;
+}
